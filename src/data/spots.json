@@ -1,0 +1,50 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "name": "Eiffel Tower",
+      "cover": "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=400",
+      "gallery": [
+        "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=400",
+        "https://images.unsplash.com/photo-1502602898536-47ad22581b52?w=400"
+      ],
+      "location": {
+        "latitude": 48.8584,
+        "longitude": 2.2945,
+        "address": "Champ de Mars, 5 Avenue Anatole France",
+        "city": "Paris",
+        "country": "France"
+      },
+      "category": ["Monument", "Tourist Attraction"],
+      "description": "The Eiffel Tower is a wrought-iron lattice tower on the Champ de Mars in Paris, France.",
+      "rating": 4.8,
+      "reviewCount": 12345,
+      "bestTimeToVisit": "April to June, September to November",
+      "activities": ["Sightseeing", "Photography"],
+      "imageSources": ["Unsplash", "Pixabay"]
+    },
+    {
+      "id": 2,
+      "name": "Louvre Museum",
+      "cover": "https://images.unsplash.com/photo-1566139884456-d736c4b4b2b8?w=400",
+      "gallery": [
+        "https://images.unsplash.com/photo-1566139884456-d736c4b4b2b8?w=400",
+        "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=400"
+      ],
+      "location": {
+        "latitude": 48.8606,
+        "longitude": 2.3376,
+        "address": "Rue de Rivoli",
+        "city": "Paris",
+        "country": "France"
+      },
+      "category": ["Museum", "Art", "Culture"],
+      "description": "The world's largest art museum and a historic monument in Paris, France.",
+      "rating": 4.7,
+      "reviewCount": 8765,
+      "bestTimeToVisit": "October to March",
+      "activities": ["Art Viewing", "Cultural Tours"],
+      "imageSources": ["Unsplash"]
+    }
+  ]
+}

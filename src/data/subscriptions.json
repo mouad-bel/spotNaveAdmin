@@ -1,0 +1,22 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "type": "Premium",
+      "price": 29.99,
+      "link": "https://example.com/premium"
+    },
+    {
+      "id": 2,
+      "type": "Basic",
+      "price": 9.99,
+      "link": "https://example.com/basic"
+    },
+    {
+      "id": 3,
+      "type": "Pro",
+      "price": 49.99,
+      "link": "https://example.com/pro"
+    }
+  ]
+}
